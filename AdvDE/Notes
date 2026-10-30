@@ -1,0 +1,64 @@
+DATA LAKE - Storage Sys to hold large amounts of data in its original or processed form
+
+DATA WareHouse - Sys designed to store organized, integrated data for reporting amd analytics queries
+
+DATA - Collection of Raw Facts
+
+Information - organized data or  Data that has been proceesed for meaningful
+
+Data Pipeline - Sequence of steps through which data moves from source to destination, with optional processing and transformation along the way
+
+Ex -
+Data Source (online shopping app)
+
+Collect order information
+
+Data Processing
+
+Data Storage
+
+Data Analytics
+
+BigData -
+
+Vs    Velocity - speed at which data is generated, transmitted, processed
+
+Variety - Types of data format
+
+Veracity (data Quality) - Accuracy, consistency , reliability
+
+Value - Sales data what benefit do we get from data?
+
+Volume - Amounts of data (SIZE)
+
+
+Processing -
+
+Traditional Data Processing -
+
+Single Machine
+
+Distributed data Processing -
+
+Divides data and computational work across multiple machines or resources
+
+Batch1  batch2 batch3
+
+Problems that solve spark helps to solve
+
+Reads millions of data
+Remove duplicates
+calculate revenue
+Join
+Generate Reports
+store the result
+
+Apache spark - engine  for performing these operations at scale
+
+PySpark allows python developer to use Apache Spark
+
+
+
+
+
+
