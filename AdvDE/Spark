@@ -1,1 +1,46 @@
 Apache Spark -
+
+
+RDD- Resilient Distributed DATASET
+
+Types of Transformations
+
+Narrow and wide
+
+Narrow -
+
+p1  p2 p3
+
+
+Wide -
+
+Redistribute data between partitions   called shuffle
+
+P1 IT - 1000   P2 HR - 2000
+P3 IT- 3000    P4 HR - 1500
+
+Grouping - IT 4000     HR 3500
+
+
+Driver -> Brain
+
+cluster Manager -> Manages the resources available in cluster
+
+Executors -> Execute tasks assigned by the tasks
+
+
+Pyspark - Python API for Apache Spark
+
+allows developers to use sparks distributed processing
+
+
+#RDD Resilient Distributed dataset
+
+immutable
+Distributed collection of data  that spark can process in parallel across multiple partition
+
+
+
+
+
+

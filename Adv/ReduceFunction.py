@@ -18,4 +18,8 @@ result = reduce(
     lambda a, b : a+b, numbers
 )
 
+res1 = map(lambda x : x * 2 , numbers)
+
+even = filter(lambda x : x % 2 == 0, numbers)
+
 print(result)
