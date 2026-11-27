@@ -42,5 +42,11 @@ Distributed collection of data  that spark can process in parallel across multip
 
 
 
+Monday (9, 10) - 10, 20 , 22
+Monday(9, 10) - 11, 21
 
+monday  9 - [9, 10, 11]
+monday 10 - {20, 21]
+
+transform.py
 

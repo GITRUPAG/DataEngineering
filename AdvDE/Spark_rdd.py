@@ -137,8 +137,7 @@ counts = r2.countByValue() # returns dict
 # {10:1, 30:1}
 
 
-# AggregateByKey() & CombineByKey()
-
+# AggregateByKey() & CombineByKey()   sortBy()
 employees = [
     ("IT", 3000),
 ("HR", 1000),
